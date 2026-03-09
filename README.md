@@ -1,4 +1,3 @@
-أكيد—ده نص README/Notes جاهز تحطه في الريبو عشان تفتكر بالظبط “أنا عملت إيه” في الـ `useContext` والـ Initial Name في الـ LoanForm. (انسخه زي ما هو)
 
 ---
 
@@ -149,5 +148,4 @@ const myInputcontext = useContext(loaninputcontext);
 
 ---
 
-لو تحب، أعمله لك كنسخة أقصر جدًا (5 سطور) أو أرتبه بعناوين ملفات فعلية زي:
 `App.jsx → LoanForm.jsx → MyComponent.jsx → context/Usercontext.jsx`.
